@@ -1,5 +1,9 @@
 # Victus Fan Control
 
+🇪🇸 Español · [🇬🇧 English](README.en.md)
+
+**🙏 ¿Funciona en tu laptop? Dinos tu modelo [aquí](https://github.com/riqgonzalo/victus-fan-control/issues/new?template=reporte.yml).**
+
 Widget de **KDE Plasma 6** con estética gamer para controlar los ventiladores y ver las temperaturas de laptops **HP Victus / Omen** en Linux, usando el driver `hp-wmi` que ya viene en el kernel. No hace falta compilar módulos ni instalar DKMS.
 
 ![Captura del widget](docs/captura.png)

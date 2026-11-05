@@ -1,0 +1,41 @@
+name: "✅/❌ ¿Funciona en tu laptop? · Does it work on your laptop?"
+description: "Cuenta si te funcionó · Tell us whether it worked"
+title: "[Reporte] "
+labels: ["reporte"]
+body:
+  - type: dropdown
+    id: resultado
+    attributes:
+      label: "Resultado · Result"
+      options:
+        - "✅ Funciona todo · Everything works"
+        - "🟡 Funciona en parte · Partially works"
+        - "❌ No funciona · Doesn't work"
+    validations:
+      required: true
+  - type: input
+    id: entorno
+    attributes:
+      label: "Distro y versión de Plasma · Distro and Plasma version"
+      placeholder: "Fedora 44, Plasma 6.7"
+    validations:
+      required: true
+  - type: input
+    id: extra
+    attributes:
+      label: "Modelo exacto · Exact model (cat /sys/class/dmi/id/product_name)"
+      placeholder: "Victus by HP Gaming Laptop 15-fa0xxx"
+  - type: checkboxes
+    id: partes
+    attributes:
+      label: "¿Qué funciona? · What works?"
+      options:
+        - label: "RPM de los ventiladores · Fan RPM"
+        - label: "Temperaturas · Temperatures"
+        - label: "Modo AUTO/TURBO"
+        - label: "Perfil de energía · Power profile"
+  - type: textarea
+    id: detalles
+    attributes:
+      label: "Detalles / errores · Details / errors"
+      render: text
