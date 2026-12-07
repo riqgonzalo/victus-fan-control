@@ -46,7 +46,7 @@ case "$1" in
       gpust=$(rd "${G}power/runtime_status")
       # Solo consultar la GPU si ya está despierta, para no gastar batería
       if [ "$gpust" = active ] && command -v nvidia-smi >/dev/null; then
-        gpu=$(timeout 3 nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits 2>/dev/null | head -1 | tr -dc 0-9)
+        gpu=$(timeout 3 nvidia-smi --query-gpu=temperature.gpu --format=csv,noheader,nounits 2>/dev/null | head -1 | cut -d. -f1 | tr -dc 0-9)
       fi
     fi
     prof=$(busctl --system get-property "${PPD[@]}" ActiveProfile 2>/dev/null | sed -E 's/^s "(.*)"$/\1/')
